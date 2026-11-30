@@ -90,9 +90,9 @@ cv:
         url: https://github.com/Shahriarmsakib/robot-visual-imitation-maniskill
         summary: Simulation study in ManiSkill 3 of whether a vision-based manipulation policy (ACT from RGB) can learn from a few action-labelled demonstrations plus many action-free ones, and which errors in inferred action labels break it.
         highlights:
-          - Built a reproducible simulation study with stage-wise failure analysis and paired statistical tests; found that inverse-dynamics pseudo-labels for 900 action-free demonstrations collapse the policy (0/100 vs 95/100 with true labels on identical images).
-          - Designed a controlled label-noise experiment showing that error structure matters more than error size; random noise at the inverse-dynamics model's accuracy is nearly harmless (93/100), while systematic shrinkage (1/100) or time-correlated noise (52/100) alone breaks the policy.
-          - Developing labellers that avoid these failure modes (image-based gripper-position labels raise success from 0 to 50–74/100); goal is label-quality measures that predict policy performance, toward learning reliable robot skills from action-free video (ongoing; single-seed simulation results).
+          - Built a reproducible simulation study (100 action-labelled plus 900 action-free demonstrations) with stage-wise failure analysis and paired tests across three training seeds; pseudo-labels from a briefly trained inverse dynamics model collapse the policy (0/100 vs 95–97/100 with true labels on identical images).
+          - Showed with controlled label-noise experiments that error structure, not per-step accuracy, decides success; random noise at per-step R² 0.25 keeps 93–95/100, while systematic shrinkage at R² 0.91 drops it to 23–26/100 and time-correlated noise to 47–52/100.
+          - Developed an image-anchored labeller that fuses CNN gripper-position estimates with inverse-dynamics motion in a Kalman smoother, raising success from 24 to 76/100 on average (true-label limit 96); next are fewer labelled demonstrations and a second task (ongoing; simulation only).
 
       - name: Facial expression recognition using CNNs
         url: https://github.com/Shahriarmsakib/Facial-Expression-Recognition-using-CNN
