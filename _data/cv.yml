@@ -67,11 +67,11 @@ cv:
           - Coordinated a five-member team and presented monthly query-based reports on a dashboard for 13 stakeholders.
 
     Publications:
-      - title: "Robustness Evaluation for EMG-Based Pose Estimation Models under Controlled Perturbations"
-        publisher: Manuscript under anonymous peer review
-        date: 2026-10
-        url: https://github.com/Shahriarmsakib/emg-robust-toolkit
-        summary: "**S. M. Sakib**, et al. Lightweight stress-testing toolkit for EMG pose estimation models using controlled perturbations (additive noise, channel dropout, amplitude scaling, temporal shift); compares model failure profiles under changing sensing conditions."
+      - title: "EMG-Robust: A Lightweight Stress-Testing Toolkit for EMG-Based Human-Robot Interfaces"
+        publisher: "2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI '27), Short Contributions (accepted)"
+        date: 2026-12
+        url: https://doi.org/10.5281/zenodo.24812118
+        summary: "**S. M. Sakib**, K. N. Hafiz. Open-source toolkit that stress-tests EMG pose estimation models with additive noise, channel dropout, amplitude scaling and temporal shift; on two emg2pose baselines, models with similar clean accuracy showed different failure profiles (noise raised one model's error by up to 51%; the other was twice as sensitive to temporal shift)."
 
       - title: "Enhancing breast cancer classification via histopathological image analysis: Leveraging self-supervised contrastive learning and transfer learning"
         publisher: Heliyon, 10(2), e24094

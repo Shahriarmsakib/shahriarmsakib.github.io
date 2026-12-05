@@ -1,18 +1,20 @@
 ---
 ---
 
-@unpublished{sakib2026robustness,
-  abbr            = {Submitted},
-  bibtex_show     = {true},
-  title           = {Robustness Evaluation for EMG-Based Pose Estimation Models under Controlled Perturbations},
-  author          = {Sakib, Shahriar M. and others},
-  year            = {2026},
-  month           = {oct},
-  note            = {Manuscript currently under anonymous peer review.},
-  code            = {https://github.com/Shahriarmsakib/emg-robust-toolkit},
-  abstract        = {Developed a lightweight stress-testing toolkit for EMG pose estimation models using controlled perturbations such as additive noise, channel dropout, amplitude scaling, and temporal shift. The work compares model failure profiles under changing sensing conditions and studies robustness considerations for downstream human robot interaction.},
-  preview         = {emg_robust.png},
-  selected        = {true}
+@inproceedings{sakib2027emgrobust,
+  abbr        = {HRI},
+  bibtex_show = {true},
+  title       = {EMG-Robust: A Lightweight Stress-Testing Toolkit for EMG-Based Human-Robot Interfaces},
+  author      = {Sakib, Shahriar M. and Hafiz, Khandaker Nusaiba},
+  booktitle   = {2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI '27), Short Contributions},
+  year        = {2027},
+  note        = {Accepted, to appear.},
+  doi         = {10.5281/zenodo.24812118},
+  html        = {https://doi.org/10.5281/zenodo.24812118},
+  code        = {https://github.com/Shahriarmsakib/emg-robust-toolkit},
+  abstract    = {Surface EMG is increasingly used to read human intent for prostheses and wearable robots, but EMG models are usually evaluated on clean benchmark recordings. EMG-Robust is a lightweight, open-source toolkit that stress-tests EMG pose estimation models with four controlled perturbations (additive noise, channel dropout, amplitude scaling and temporal shift) at three severity levels, repeated over fixed seeds, and generates reproducible robustness tables and heatmaps. On two released emg2pose baselines and two unseen users, severe noise raised NeuroPose's landmark error by up to 51%, while vemg2pose was less sensitive to noise but more than twice as sensitive to temporal shift (up to 21%). Models ranked by clean accuracy can fail in different ways, and the toolkit helps find these weaknesses before a model is used to control a robot.},
+  preview     = {emg_robust.png},
+  selected    = {true}
 }
 
 @article{ashraf2024enhancing,
