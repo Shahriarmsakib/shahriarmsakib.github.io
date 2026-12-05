@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Submitted a manuscript on robustness evaluation for EMG-based pose estimation models under controlled perturbations It is currently under anonymous peer review. [GitHub](https://github.com/Shahriarmsakib/emg-robust-toolkit)
+Submitted EMG-Robust, a stress-testing toolkit for EMG pose estimation models, to HRI 2027. [GitHub](https://github.com/Shahriarmsakib/emg-robust-toolkit)
