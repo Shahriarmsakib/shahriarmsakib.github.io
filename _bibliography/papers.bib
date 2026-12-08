@@ -1,6 +1,19 @@
 ---
 ---
 
+@unpublished{sakib2026beyond,
+  abbr        = {RA-L},
+  bibtex_show = {true},
+  title       = {Beyond Per-Step Accuracy: Diagnosing and Reducing Structured Pseudo-Label Errors in Label-Efficient Robot Visual Imitation},
+  author      = {Sakib, Shahriar M. and Hafiz, Khandaker Nusaiba},
+  year        = {2026},
+  note        = {Submitted to IEEE Robotics and Automation Letters (RA-L), December 2026. Under review.},
+  code        = {https://github.com/Shahriarmsakib/robot-visual-imitation-maniskill},
+  abstract    = {In label-efficient imitation learning, an inverse dynamics model (IDM) trained on a few action-labelled demonstrations generates pseudo-action labels for action-free ones, and these labels are usually judged by per-step accuracy. On simulated ManiSkill PickCube with 100 labelled and 900 action-free demonstrations, IDM labels reach a per-step R² of 0.86–0.89, yet an ACT policy trained on them succeeds in 24% of episodes, against 96% with true actions. Controlled experiments show that random action errors barely affect success (94%), while temporally correlated errors and systematic shrinkage degrade it (49% and 25%). Across 33 label sets, ten-step accumulated error tracks success far better than per-step R² (Spearman ρ = −0.86 versus +0.56). Position-anchored pseudo-labelling, which fuses image-based gripper positions with IDM predictions by Kalman smoothing, raises success to 76% and keeps its advantage with 50 and 25 labelled demonstrations. All 23 predictions written before the experiments are reported with their outcomes.},
+  preview     = {ral2026_label_errors.jpg},
+  selected    = {true}
+}
+
 @inproceedings{sakib2027emgrobust,
   abbr        = {HRI},
   bibtex_show = {true},
@@ -10,6 +23,7 @@
   year        = {2027},
   note        = {Accepted, to appear.},
   doi         = {10.5281/zenodo.24812118},
+  arxiv       = {2612.08524},
   html        = {https://doi.org/10.5281/zenodo.24812118},
   code        = {https://github.com/Shahriarmsakib/emg-robust-toolkit},
   abstract    = {Surface EMG is increasingly used to read human intent for prostheses and wearable robots, but EMG models are usually evaluated on clean benchmark recordings. EMG-Robust is a lightweight, open-source toolkit that stress-tests EMG pose estimation models with four controlled perturbations (additive noise, channel dropout, amplitude scaling and temporal shift) at three severity levels, repeated over fixed seeds, and generates reproducible robustness tables and heatmaps. On two released emg2pose baselines and two unseen users, severe noise raised NeuroPose's landmark error by up to 51%, while vemg2pose was less sensitive to noise but more than twice as sensitive to temporal shift (up to 21%). Models ranked by clean accuracy can fail in different ways, and the toolkit helps find these weaknesses before a model is used to control a robot.},

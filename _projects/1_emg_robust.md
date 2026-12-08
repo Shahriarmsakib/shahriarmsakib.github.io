@@ -10,7 +10,7 @@ related_publications: true
 ---
 
 {% cite sakib2027emgrobust %}<br>
-**Status:** Accepted at the 2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI '27), Short Contributions · **Preprint:** [Zenodo](https://doi.org/10.5281/zenodo.24812118) · **Code:** [GitHub](https://github.com/Shahriarmsakib/emg-robust-toolkit) ([archived release](https://doi.org/10.5281/zenodo.24808973))
+**Status:** Accepted at the 2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI '27), Short Contributions · **Preprint:** [arXiv](https://arxiv.org/abs/2612.08524) / [Zenodo](https://doi.org/10.5281/zenodo.24812118) · **Code:** [GitHub](https://github.com/Shahriarmsakib/emg-robust-toolkit) ([archived release](https://doi.org/10.5281/zenodo.24808973))
 
 Developed a lightweight stress-testing toolkit for EMG pose estimation models using controlled perturbations such as additive noise, channel dropout, amplitude scaling, and temporal shift. The work compares model failure profiles under changing sensing conditions and studies robustness considerations for downstream human robot interaction.
 

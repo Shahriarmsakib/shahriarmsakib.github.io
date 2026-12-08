@@ -67,10 +67,16 @@ cv:
           - Coordinated a five-member team and presented monthly query-based reports on a dashboard for 13 stakeholders.
 
     Publications:
+      - title: "Beyond Per-Step Accuracy: Diagnosing and Reducing Structured Pseudo-Label Errors in Label-Efficient Robot Visual Imitation"
+        publisher: "IEEE Robotics and Automation Letters (RA-L), submitted December 2026"
+        date: 2026-12
+        url: https://github.com/Shahriarmsakib/robot-visual-imitation-maniskill
+        summary: "**S. M. Sakib**, K. N. Hafiz. Shows that pseudo-action labels with high per-step accuracy (R² 0.86–0.89) still train weak visual imitation policies (24% vs 96% success with true actions) because their errors are temporally structured; image-anchored pseudo-labels raise success to 76% (simulation, three seeds)."
+
       - title: "EMG-Robust: A Lightweight Stress-Testing Toolkit for EMG-Based Human-Robot Interfaces"
         publisher: "2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI '27), Short Contributions (accepted)"
         date: 2026-12
-        url: https://doi.org/10.5281/zenodo.24812118
+        url: https://arxiv.org/abs/2612.08524
         summary: "**S. M. Sakib**, K. N. Hafiz. Open-source toolkit that stress-tests EMG pose estimation models with additive noise, channel dropout, amplitude scaling and temporal shift; on two emg2pose baselines, models with similar clean accuracy showed different failure profiles (noise raised one model's error by up to 51%; the other was twice as sensitive to temporal shift)."
 
       - title: "Enhancing breast cancer classification via histopathological image analysis: Leveraging self-supervised contrastive learning and transfer learning"
@@ -86,13 +92,13 @@ cv:
         summary: "A. T. M. S. Rahman, **S. M. Sakib**, M. K. Reza, A. Basak, K. N. Hafiz, M. S. Islam, T. Hosono. Compared independent-training, averaged-data, and transfer-learning LSTMs for basin-wide forecasting; transfer learning matches per-well accuracy with far less training effort."
 
     Projects:
-      - name: "Label-efficient visual imitation: learning from imperfect action labels (ongoing)"
+      - name: "Label-efficient visual imitation: learning from imperfect action labels (submitted to IEEE RA-L)"
         url: https://github.com/Shahriarmsakib/robot-visual-imitation-maniskill
         summary: Simulation study in ManiSkill 3 of whether a vision-based manipulation policy (ACT from RGB) can learn from a few action-labelled demonstrations plus many action-free ones, and which errors in inferred action labels break it.
         highlights:
           - Built a reproducible simulation study (100 action-labelled plus 900 action-free demonstrations) with stage-wise failure analysis and paired tests across three training seeds; pseudo-labels from a briefly trained inverse dynamics model collapse the policy (0/100 vs 95–97/100 with true labels on identical images).
           - Showed with controlled label-noise experiments that error structure, not per-step accuracy, decides success; random noise at per-step R² 0.25 keeps 93–95/100, while systematic shrinkage at R² 0.91 drops it to 23–26/100 and time-correlated noise to 47–52/100.
-          - Developed an image-anchored labeller that fuses CNN gripper-position estimates with inverse-dynamics motion in a Kalman smoother, raising success from 24 to 76/100 on average (true-label limit 96); next are fewer labelled demonstrations and a second task (ongoing; simulation only).
+          - Developed an image-anchored labeller that fuses CNN gripper-position estimates with inverse-dynamics motion in a Kalman smoother, raising success from 24 to 76/100 on average (true-label limit 96) and staying ahead with 50 and 25 labelled demonstrations (58 vs 10, 19 vs 3); paper submitted to IEEE RA-L (simulation only).
 
       - name: Facial expression recognition using CNNs
         url: https://github.com/Shahriarmsakib/Facial-Expression-Recognition-using-CNN
