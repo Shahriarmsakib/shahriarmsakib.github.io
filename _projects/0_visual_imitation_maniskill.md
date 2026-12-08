@@ -8,7 +8,7 @@ category: ongoing
 github: https://github.com/Shahriarmsakib/robot-visual-imitation-maniskill
 ---
 
-**Paper:** _Beyond Per-Step Accuracy: Diagnosing and Reducing Structured Pseudo-Label Errors in Label-Efficient Robot Visual Imitation_. S. M. Sakib, K. N. Hafiz. Submitted to IEEE Robotics and Automation Letters (RA-L), December 2026; under review · **Code and full results:** [GitHub](https://github.com/Shahriarmsakib/robot-visual-imitation-maniskill)
+**Paper:** _Beyond Per-Step Accuracy: Diagnosing and Reducing Structured Pseudo-Label Errors in Label-Efficient Robot Visual Imitation_. S. M. Sakib, K. N. Hafiz. Submitted to IEEE Robotics and Automation Letters (RA-L), December 2026; under review · **Preprint:** [arXiv](https://arxiv.org/abs/2612.10473) · **Code and full results:** [GitHub](https://github.com/Shahriarmsakib/robot-visual-imitation-maniskill)
 
 **Status:** simulation only; core results repeated with three training seeds (updated December 2026)
 

@@ -70,7 +70,7 @@ cv:
       - title: "Beyond Per-Step Accuracy: Diagnosing and Reducing Structured Pseudo-Label Errors in Label-Efficient Robot Visual Imitation"
         publisher: "IEEE Robotics and Automation Letters (RA-L), submitted December 2026"
         date: 2026-12
-        url: https://github.com/Shahriarmsakib/robot-visual-imitation-maniskill
+        url: https://arxiv.org/abs/2612.10473
         summary: "**S. M. Sakib**, K. N. Hafiz. Shows that pseudo-action labels with high per-step accuracy (R² 0.86–0.89) still train weak visual imitation policies (24% vs 96% success with true actions) because their errors are temporally structured; image-anchored pseudo-labels raise success to 76% (simulation, three seeds)."
 
       - title: "EMG-Robust: A Lightweight Stress-Testing Toolkit for EMG-Based Human-Robot Interfaces"
